@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="login-2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/login-001/TimingFramework-0.55.jar!/" />
+      <root url="jar://$PROJECT_DIR$/login-001/javax.mail.jar!/" />
+      <root url="jar://$PROJECT_DIR$/login-001/activation-1.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/login-001/miglayout-4.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/login-001/mysql-connector-java-5.1.23-bin.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="login-001">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/login-001/dist/login-001.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
